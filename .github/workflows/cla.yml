@@ -18,7 +18,7 @@ jobs:
     if: github.event_name == 'pull_request_target'
     steps:
       - name: Check CLA
-        uses: contributor-assistant/github-action@v2.2.0
+        uses: contributor-assistant/github-action@v2.6.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
