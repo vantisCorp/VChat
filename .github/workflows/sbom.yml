@@ -24,7 +24,7 @@ jobs:
           node-version: '20'
           
       - name: Generate SBOM
-        uses: anchore/sbom-action@v0.15.0
+        uses: anchore/sbom-action@v0.23.1
         with:
           artifact-name: sbom.spdx.json
           format: spdx-json
