@@ -22,8 +22,8 @@
   "author": "Vantis Corporation",
   "license": "AGPL-3.0",
   "dependencies": {
-    "@sentry/node": "^7.100.0",
-    "@sentry/react": "^7.100.0",
+    "@sentry/node": "^10.49.0",
+    "@sentry/react": "^10.49.0",
     "@sentry/tracing": "^7.100.0"
   },
   "devDependencies": {

@@ -22,7 +22,7 @@
   "author": "VantisCorp",
   "license": "MIT",
   "dependencies": {
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
