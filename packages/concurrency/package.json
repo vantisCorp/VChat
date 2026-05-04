@@ -22,7 +22,7 @@
   "author": "V-COMM Team",
   "license": "MIT",
   "dependencies": {
-    "ioredis": "^5.3.0"
+    "ioredis": "^5.10.1"
   },
   "devDependencies": {
     "@types/node": "^25.3.5",

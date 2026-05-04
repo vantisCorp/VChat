@@ -33,8 +33,8 @@
   "author": "Vantis Corporation",
   "license": "MIT",
   "dependencies": {
-    "uuid": "^13.0.0",
-    "zod": "^4.3.6"
+    "uuid": "^14.0.0",
+    "zod": "^4.4.2"
   },
   "devDependencies": {
     "@types/node": "^25.3.5",
